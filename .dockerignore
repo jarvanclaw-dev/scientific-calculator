@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+*.pyc
+__pycache__
+*.egg-info
+.venv
+venv
+.env
+.local
+.vscode
+.idea
+*.md
+!README.md
+dist
+next-env.d.ts
